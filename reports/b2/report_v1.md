@@ -45,7 +45,7 @@ lost 19.8%; the best gained 13.3%. The tail is not a single outlier: 1.21% of we
 beyond three standard deviations, while a normal distribution predicts 0.27% — about
 four and a half times as many. A normal model would therefore understate the frequency
 of the weeks that matter most. Two choices follow: risk is sized from realised
-volatility rather than a normal quantile, and every interval reported in §3.3 and §3.5
+volatility rather than a normal quantile, and every interval reported later in this section
 comes from a block bootstrap, not from a normality assumption.
 
 ![Figure 3. Weekly return distribution: histogram with a normal fit, and the normal Q–Q plot. The tails leave the reference line on both sides; skew −0.55, excess kurtosis 6.08. Source: `reports/figures/eda_02_dist.png`.](figures/fig3_dist.png)
@@ -82,7 +82,8 @@ consequences were passed back to the feature owner: drop one of the three moment
 columns; until then any coefficient on them is not interpretable, though predictions
 are unaffected because the projection is unique. It also justifies PCA rather than
 makes it fashionable: eight principal components reach 90% of the variance, the first
-alone 44.4% (appendix, Figure 7).
+alone 44.4% (the scree plot is `reports/figures/eda_07_pca.png`, not reproduced here to
+stay within the ten-page limit).
 
 ![Figure 4. Left: 22 × 22 correlation matrix. Right: variance inflation factors (top 12, capped at 50). Footnote records the exact linear dependency and the matrix rank. Source: `reports/figures/eda_04_corr.png`.](figures/fig4_corr.png)
 
