@@ -53,7 +53,7 @@
 | 变量 | 类型 | 单位 | 含义 | 计算方式 / 备注 |
 |---|---|---|---|---|
 | `date` | datetime | — | 交易日 | 7,550 个 |
-| `f` | float | 无量纲 | **当日复权因子** | `adj_close / close_raw`，1996 年 0.589 → 2025 年 0.989 |
+| `f` | float | 无量纲 | **当日复权因子** | `adj_close / close_raw`，1996 年 0.589 → 2025 年 0.992 |
 | `open` | float | 美元（合成价） | 复权开盘 | `open_raw × f` |
 | `high` | float | 美元（合成价） | 复权最高 | `high_raw × f` |
 | `low` | float | 美元（合成价） | 复权最低 | `low_raw × f` |
