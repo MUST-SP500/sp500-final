@@ -26,7 +26,7 @@
 
 ## `daily_panel.parquet`（中间产物，B3 特征工程用）
 
-日频、已复权、已对齐宏观，11 列：`date, f, open, high, low, close, adj_close, close_raw, volume, vix, dgs10, dtb3`
+日频、已复权、已对齐宏观，12 列：`date, f, open, high, low, close, adj_close, close_raw, volume, vix, dgs10, dtb3`
 
 ### 两个面板同名不同义？—— 不，已经拉齐了
 
@@ -98,7 +98,7 @@
 
 | 检查 | 实测 | 判定 |
 |---|---|---|
-| 面板规模 | 1,566 周 × 12 列；日面板 7,550 × 11 | ✅ |
+| 面板规模 | 1,566 周 × 12 列；日面板 7,550 × 12 | ✅ |
 | 每年周数 | 52–53，无断年 | ✅ |
 | 任意缺失 | 12 列全部 0 缺失 | ✅ |
 | 周 `close` vs 当日 `adj_close` | 逐行完全相等（`atol=0`） | ✅ |
